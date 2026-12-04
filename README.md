@@ -7,7 +7,7 @@ Enable **Herd** in the dog's Training tab. Your handlers still need to teach the
 ## Requirements
 
 - RimWorld 1.7
-- Vanilla Ranching Expanded (and its dependencies)
+- [Vanilla Ranching Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3850550231) (and its dependencies)
 - Any of the animal mods below, if you want their dogs to herd. They're all optional.
 
 ## Supported dogs
@@ -16,18 +16,18 @@ The mod patches 23 animal definitions across 12 mods. Different mods sometimes a
 
 | Animal mod | Dogs |
 | --- | --- |
-| Vanilla Animals Expanded | Corgi, German Shepherd, Rottweiler, Poodle |
-| Stray Dogs | Border Collie, Collie, Old English Sheepdog, Welsh Corgi, Swedish Vallhund, Standard Poodle, Bernese Mountain Dog, Schnauzer |
-| Erin's Fluffy Fauna | Corgi |
-| Border Collies | Border Collie |
-| German Shepherd | German Shepherd |
-| Malinois | Belgian Malinois |
-| Sheepdog | Border Collie |
-| Swedish Vallhund | Swedish Vallhund |
-| Rimshepherd | Rimshepherd |
-| Grimstone Beasts | Sheepdog |
-| Vanilla Genetics Expanded | Dogman, Mechawolf |
-| HC Animal | Samoyed |
+| [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948) | Corgi, German Shepherd, Rottweiler, Poodle |
+| [Stray Dogs (rescued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3549460027) | Border Collie, Collie, Old English Sheepdog, Welsh Corgi, Swedish Vallhund, Standard Poodle, Bernese Mountain Dog, Schnauzer |
+| [Erin's Fluffy Fauna](https://steamcommunity.com/sharedfiles/filedetails/?id=3521909777) | Corgi |
+| [Border Collies](https://steamcommunity.com/sharedfiles/filedetails/?id=2261957667) | Border Collie |
+| [German Shepherd](https://steamcommunity.com/sharedfiles/filedetails/?id=1205488606) | German Shepherd |
+| [Ann's Belgian Malinois](https://steamcommunity.com/sharedfiles/filedetails/?id=3058371446) | Belgian Malinois |
+| [Sheepdog - Border Collie Herding Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3698590419) | Border Collie |
+| [Swedish Vallhunds](https://steamcommunity.com/sharedfiles/filedetails/?id=2843729842) | Swedish Vallhund |
+| [Rimshepherd](https://steamcommunity.com/sharedfiles/filedetails/?id=2180925015) | Rimshepherd |
+| [Grimstone Beasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3535302121) | Sheepdog |
+| [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906) | Dogman, Mechawolf |
+| [HC Animal Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3238206164) | Samoyed |
 
 Vanilla Ranching Expanded's own Collie already supports Herd and doesn't need a patch.
 
@@ -49,6 +49,6 @@ I chose dogs based on their herding history or potential, rather than simply inc
 
 The XML patches add the `VRE_Herd` eligibility tag only when the animal exists and doesn't already have it.
 
-The mod icon uses the front-facing corgi artwork from Vanilla Animals Expanded, with permission.
+The mod icon uses the front-facing corgi artwork from [Vanilla Animals Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2871933948), with permission.
 
 For exact `ThingDef` names and inclusion decisions, see [BREED_DECISIONS.csv](BREED_DECISIONS.csv).
