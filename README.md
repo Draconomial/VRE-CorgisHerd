@@ -37,12 +37,6 @@ Vanilla Ranching Expanded's own Collie already supports Herd and doesn't need a 
 2. Enable **Vanilla Ranching Expanded**, its dependencies, the animal mods you use, and **VRE Corgis Herd**.
 3. Sort your mod list. The patch declares that it should load after Vanilla Ranching Expanded and any of the 12 supported animal mods you have enabled.
 
-## Compatibility testing
-
-In a RimWorld 1.7 test colony with all 12 animal mods enabled, all 23 dogs spawned and learned **Herd**. A test helper checked training eligibility and used the game's training methods to teach the prerequisites and Herd.
-
-Some animal mods still list older RimWorld versions. The test covered Herd training with those installed versions. Other releases may change or remove animal definitions.
-
 ## Notes
 
 I chose dogs based on their herding history or potential, rather than simply including every canine. Dogman and Mechawolf are deliberate fictional exceptions; I included Mechawolf because a mechanical canine could plausibly be programmed to herd livestock.
