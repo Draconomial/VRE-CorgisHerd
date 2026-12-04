@@ -2,7 +2,7 @@
 
 A compatibility mod for **RimWorld 1.7** that lets more dogs learn **Herd** in [Vanilla Ranching Expanded](https://github.com/Vanilla-Expanded/VanillaRanchingExpanded).
 
-It makes selected breeds eligible for Herd training; it doesn't train them automatically.
+Enable **Herd** in the dog's Training tab. Your handlers still need to teach the prerequisites and complete the training.
 
 ## Requirements
 
@@ -34,13 +34,21 @@ Vanilla Ranching Expanded's own Collie already supports Herd and doesn't need a 
 ## Installation
 
 1. Download this repository as a ZIP and extract it into your RimWorld `Mods` folder. The extracted mod folder should contain `About` and `Patches`.
-2. Enable **Vanilla Ranching Expanded** and **VRE Corgis Herd Too** in your mod list.
-3. Load this mod after Vanilla Ranching Expanded and the animal mods you're using.
+2. Enable **Vanilla Ranching Expanded**, its dependencies, the animal mods you use, and **VRE Corgis Herd**.
+3. Sort your mod list. The patch declares that it should load after Vanilla Ranching Expanded and any of the 12 supported animal mods you have enabled.
+
+## Compatibility testing
+
+In a RimWorld 1.7 test colony with all 12 animal mods enabled, all 23 dogs spawned and learned **Herd**. A test helper checked training eligibility and used the game's training methods to teach the prerequisites and Herd.
+
+Some animal mods still list older RimWorld versions. The test covered Herd training with those installed versions. Other releases may change or remove animal definitions.
 
 ## Notes
 
 I chose dogs based on their herding history or potential, rather than simply including every canine. Dogman and Mechawolf are deliberate fictional exceptions; I included Mechawolf because a mechanical canine could plausibly be programmed to herd livestock.
 
-The XML patches add the `VRE_Herd` eligibility tag only when the animal exists and doesn't already have it. Normal training requirements still apply. Some targeted breeds may be unavailable in current versions of their source mods; not every combination has been tested in-game.
+The XML patches add the `VRE_Herd` eligibility tag only when the animal exists and doesn't already have it.
+
+The mod icon uses the front-facing corgi artwork from Vanilla Animals Expanded, with permission.
 
 For exact `ThingDef` names and inclusion decisions, see [BREED_DECISIONS.csv](BREED_DECISIONS.csv).

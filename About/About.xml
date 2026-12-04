@@ -16,5 +16,17 @@
   </modDependencies>
   <loadAfter>
     <li>vanillaexpanded.ranching</li>
+    <li>VanillaExpanded.VanillaAnimalsExpanded</li>
+    <li>Qux.stray.dogs</li>
+    <li>Erin.FluffyFauna</li>
+    <li>rtp.bordercollies</li>
+    <li>forestfey.GermanShepherd</li>
+    <li>Annabelesca.Malinois</li>
+    <li>onvoidstudio.sheepdog</li>
+    <li>emil3361.swedishvallhund</li>
+    <li>Rimshepherd.XeranDereth</li>
+    <li>Abrolo.Grimstone.Beasts</li>
+    <li>VanillaExpanded.VGeneticsE</li>
+    <li>HC.Animal.continued</li>
   </loadAfter>
 </ModMetaData>
