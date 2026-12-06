@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Rimshepherd: optional species, each checked individually.
+  <!-- Weaponized Husbandry and standalone Rimshepherd share this race definition.
        Only adds VRE_Herd eligibility; does not grant training. -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/ThingDef[defName="Rimshepherd"]/race[not(trainableTags)]</xpath>

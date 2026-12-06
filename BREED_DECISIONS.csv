@@ -15,7 +15,7 @@ PatchFile,ThingDef,Decision,Reason,ReferenceURL
 "Malinois.xml","Belgian_Malinois","Include","Belgian shepherd breed originally used to herd livestock; documented stock-working background.","https://www.akc.org/expert-advice/dog-breeds/belgian-malinois-history/"
 "Sheepdog.xml","Sheepdog_BorderCollie","Include","Border Collie from the Sheepdog mod; included for its established livestock-gathering work.","https://www.akc.org/expert-advice/dog-breeds/border-collie-history/"
 "SwedishVallhund.xml","SwedishVallhund","Include","Standalone Swedish Vallhund; historical cattle herder with farm-working roots.","https://swedishvallhund.com/akc-bstandard/"
-"Rimshepherd.xml","Rimshepherd","Include","Mod-added shepherd-type dog selected for its apparent intended livestock-working role; no independent in-game herding test recorded.",""
+"Rimshepherd.xml","Rimshepherd","Include","Shepherd-type dog included for livestock work. Weaponized Husbandry and standalone Rimshepherd share this race definition. Herd training was verified separately with each mod.",""
 "GrimstoneBeasts.xml","Grimstone_Sheepdog","Include","Fictional sheepdog from Grimstone Beasts; included as a thematic working-sheepdog choice, not as a verified real-world breed.",""
 "VanillaGeneticsExpanded.xml","GR_Bearwolf","Exclude","Bearwolf: fictional bear/wolf hybrid, not a selected stock-driving dog; I am keeping this one excluded.",""
 "VanillaGeneticsExpanded.xml","GR_Beaverwolf","Exclude","Beaverwolf: beaver/wolf hybrid concept has no established livestock-herding role; I am keeping it excluded.",""

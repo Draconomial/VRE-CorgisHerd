@@ -12,7 +12,7 @@ Enable **Herd** in the dog's Training tab. Your handlers still need to teach the
 
 ## Supported dogs
 
-The mod patches 23 animal definitions across 12 mods. Different mods sometimes add the same breed.
+The patch covers 23 animal definitions across 13 optional mods. Different mods sometimes add the same breed.
 
 | Animal mod | Dogs |
 | --- | --- |
@@ -24,18 +24,22 @@ The mod patches 23 animal definitions across 12 mods. Different mods sometimes a
 | [Ann's Belgian Malinois](https://steamcommunity.com/sharedfiles/filedetails/?id=3058371446) | Belgian Malinois |
 | [Sheepdog - Border Collie Herding Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3698590419) | Border Collie |
 | [Swedish Vallhunds](https://steamcommunity.com/sharedfiles/filedetails/?id=2843729842) | Swedish Vallhund |
-| [Rimshepherd](https://steamcommunity.com/sharedfiles/filedetails/?id=2180925015) | Rimshepherd |
+| [Weaponized Husbandry](https://steamcommunity.com/sharedfiles/filedetails/?id=3253730985) or [standalone Rimshepherd](https://steamcommunity.com/sharedfiles/filedetails/?id=2180925015) | Rimshepherd |
 | [Grimstone Beasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3535302121) | Sheepdog |
 | [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906) | Dogman, Mechawolf |
 | [HC Animal Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3238206164) | Samoyed |
+
+**Choose one Rimshepherd mod.** Weaponized Husbandry and standalone Rimshepherd define the same animal. Enabling both can cause duplicate definitions.
+
+Weaponized Husbandry lists support through RimWorld 1.6. On 1.7.5028, its Rimshepherd spawned and learned Herd. RimWorld also reported five obsolete `wildness` fields in Weaponized Husbandry, even with Corgis Herd disabled.
 
 Vanilla Ranching Expanded's own Collie already supports Herd and doesn't need a patch.
 
 ## Installation
 
 1. Download this repository as a ZIP and extract it into your RimWorld `Mods` folder. The extracted mod folder should contain `About` and `Patches`.
-2. Enable **Vanilla Ranching Expanded**, its dependencies, the animal mods you use, and **VRE Corgis Herd**.
-3. Sort your mod list. The patch declares that it should load after Vanilla Ranching Expanded and any of the 12 supported animal mods you have enabled.
+2. Enable **Vanilla Ranching Expanded**, its dependencies, the animal mods you use, and **Vanilla Ranching Expanded - Corgis Herd**.
+3. Sort your mod list. The patch declares that it should load after Vanilla Ranching Expanded and any supported animal mods you have enabled.
 
 ## Notes
 
