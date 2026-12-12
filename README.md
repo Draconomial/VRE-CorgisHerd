@@ -12,7 +12,7 @@ Enable **Herd** in the dog's Training tab. Your handlers still need to teach the
 
 ## Supported dogs
 
-The patch covers 23 animal definitions across 13 optional mods. Different mods sometimes add the same breed.
+The patch covers 25 animal definitions across 14 optional mods. Different mods sometimes add the same breed.
 
 | Animal mod | Dogs |
 | --- | --- |
@@ -24,10 +24,13 @@ The patch covers 23 animal definitions across 13 optional mods. Different mods s
 | [Ann's Belgian Malinois](https://steamcommunity.com/sharedfiles/filedetails/?id=3058371446) | Belgian Malinois |
 | [Sheepdog - Border Collie Herding Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3698590419) | Border Collie |
 | [Swedish Vallhunds](https://steamcommunity.com/sharedfiles/filedetails/?id=2843729842) | Swedish Vallhund |
+| [Medieval Total Rim: Animals](https://steamcommunity.com/sharedfiles/filedetails/?id=3806262056) | Anatolian Shepherd, Pyrenean Mountain Dog |
 | [Weaponized Husbandry](https://steamcommunity.com/sharedfiles/filedetails/?id=3253730985) or [standalone Rimshepherd](https://steamcommunity.com/sharedfiles/filedetails/?id=2180925015) | Rimshepherd |
 | [Grimstone Beasts](https://steamcommunity.com/sharedfiles/filedetails/?id=3535302121) | Sheepdog |
 | [Vanilla Genetics Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2801160906) | Dogman, Mechawolf |
 | [HC Animal Continued](https://steamcommunity.com/sharedfiles/filedetails/?id=3238206164) | Samoyed |
+
+The Anatolian Shepherd and Pyrenean Mountain Dog are flock guardians. I included them as a gameplay exception so medieval colonies can train their livestock guardians to move the flock too.
 
 **Choose one Rimshepherd mod.** Weaponized Husbandry and standalone Rimshepherd define the same animal. Enabling both can cause duplicate definitions.
 
