@@ -71,3 +71,4 @@ PatchFile,ThingDef,Decision,Reason,ReferenceURL
 "MedievalTotalRimAnimals.xml","BA_French_Mastiff","Exclude","The mod describes hunting or guarding roles without a specific livestock role.","https://steamcommunity.com/sharedfiles/filedetails/?id=3806262056"
 "MedievalTotalRimAnimals.xml","BA_Gonczy_Polski","Exclude","The mod describes hunting or guarding roles without a specific livestock role.","https://steamcommunity.com/sharedfiles/filedetails/?id=3806262056"
 "MedievalTotalRimAnimals.xml","BA_Podengo","Exclude","The mod describes hunting or guarding roles without a specific livestock role.","https://steamcommunity.com/sharedfiles/filedetails/?id=3806262056"
+"MythicAgesMegafaunaBestiary.xml","MA_Manehound","Include","Descended from shepherd breeds and described as a guardian of livestock pens. Included under the flock guardian exception.","https://steamcommunity.com/sharedfiles/filedetails/?id=3537788184"
